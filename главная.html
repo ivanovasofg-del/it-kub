@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IT-КУБ Нижний Новгород | Центр цифрового образования</title>
+  <link rel="stylesheet" href="дизайн.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Шапка сайта -->
+<header class="header">
+  <div class="container">
+    <div class="header-left">
+      <img src="ITCube_фирменный знак-09.png" alt="Логотип IT-КУБ" style="max-width: 140px; height: auto;" />
+    </div>
+
+    <div class="header-center">
+      <div class="logo-text">
+        <h1>IT-КУБ Нижний Новгород</h1>
+        <p>Центр цифрового образования детей</p>
+      </div>
+
+      <nav class="nav">
+        <ul>
+          <li><a href="#home">Главная</a></li>
+          <li><a href="#administration">Администрация</a></li>
+          <li><a href="#teachers">Педагоги</a></li>
+          <li><a href="#programs">Программы</a></li>
+          <li><a href="#schedule">Расписание</a></li>
+          <li><a href="#events">Мероприятия</a></li>
+          <li><a href="#news">Новости</a></li>
+          <li><a href="#documents">Документы</a></li>
+          <li><a href="#register">Регистрация</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+  <!-- Главная: объединённый блок "Главная + О центре" -->
+<section id="home" class="hero">
+  <div class="container">
+    <!-- Крупный заголовок -->
+    <h2>IT-КУБ — стартовая площадка для юных IT-героев</h2>
+    <p class="hero-subtitle" style="font-size: 1.1rem; margin-bottom: 30px;">
+      Центр цифрового образования детей "IT-КУБ" — это новый формат дополнительного образования для детей в возрасте от 5 до 18 лет, желающих связать свою жизнь с информационными технологиями.
+    </p>
+
+    <!-- Карусель из 6 фото -->
+    <div class="carousel-container">
+      <div class="carousel">
+        <!-- Слайд 1 -->
+        <div class="slide">
+          <img src="фото1.jpg" alt="Фото 1" />
+          <!-- ВСТАВЬ ССЫЛКУ НА ФОТО ЗДЕСЬ (например, https://i.imgur.com/abc123.jpg) -->
+        </div>
+        <!-- Слайд 2 -->
+        <div class="slide">
+          <img src="фото 2.jpg" alt="Фото 2" />
+          <!-- ВСТАВЬ ССЫЛКУ НА ФОТО ЗДЕСЬ -->
+        </div>
+        <!-- Слайд 3 -->
+        <div class="slide">
+          <img src="фото3.jpg" alt="Фото 3" />
+          <!-- ВСТАВЬ ССЫЛКУ НА ФОТО ЗДЕСЬ -->
+        </div>
+        <!-- Слайд 4 -->
+        <div class="slide">
+          <img src="фото4.jpg" alt="Фото 4" />
+          <!-- ВСТАВЬ ССЫЛКУ НА ФОТО ЗДЕСЬ -->
+        </div>
+        <!-- Слайд 5 -->
+        <div class="slide">
+          <img src="фото5.jpg" alt="Фото 5" />
+          <!-- ВСТАВЬ ССЫЛКУ НА ФОТО ЗДЕСЬ -->
+        </div>
+        <!-- Слайд 6 -->
+        <div class="slide">
+          <img src="фото6.jpg" alt="Фото 6" />
+          <!-- ВСТАВЬ ССЫЛКУ НА ФОТО ЗДЕСЬ -->
+        </div>
+      </div>
+      <!-- Кнопки навигации -->
+      <button class="carousel-btn prev" onclick="prevSlide()">&#10094;</button>
+      <button class="carousel-btn next" onclick="nextSlide()">&#10095;</button>
+    </div>
+
+    <!-- Текст под каруселью -->
+    <div class="hero-content" style="font-size: 1rem; line-height: 1.7;">
+      <p><strong>IT-Куб</strong> – это центр образования детей по программам, направленным на ускоренное освоение актуальных и востребованных знаний, навыков и компетенций в сфере информационных технологий.</p>
+      <p>Мы не учим по учебникам — мы решаем реальные задачи, создаём проекты, участвуем в хакатонах и готовим настоящих цифровых профессионалов.</p>
+      <p>У нас работают практикующие педагоги, современное оборудование и — самое главное — атмосфера вдохновения и творчества.</p>
+      <p><strong>Присоединяйся к IT-КУБу — и стань тем, кто изменит будущее!</strong></p>
+    </div>
+
+    <!-- Кнопка регистрации -->
+    <a href="#register" class="btn">Записаться на обучение</a>
+  </div>
+</section>
+  <!-- Администрация -->
+  <section id="administration" class="section bg-light">
+    <div class="container">
+      <h2>Администрация ЦЦОД "IT-КУБ"</h2>
+      <p style="text-align: center; margin-bottom: 40px; color: #444;">Руководство и методисты центра</p>
+      <div class="team-grid">
+        <div class="team-member">
+          <img src="https://via.placeholder.com/150/d6eaf8/1a5276?text=Полякова" alt="Полякова А.А." />
+          <h4>Полякова Алина Александровна</h4>
+          <p class="role">Руководитель ЦЦОД "IT-куб"</p>
+          <p>График приёма: понедельник, пятница — 13:30–15:30</p>
+        </div>
+        <div class="team-member">
+          <img src="https://via.placeholder.com/150/d6eaf8/1a5276?text=Грехова" alt="Грехова В.В." />
+          <h4>Грехова Владислава Васильевна</h4>
+          <p class="role">Зам. руководителя по учебной работе</p>
+        </div>
+        <div class="team-member">
+          <img src="https://via.placeholder.com/150/d6eaf8/1a5276?text=Вихарева" alt="Вихарева К.С." />
+          <h4>Вихарева Ксения Сергеевна</h4>
+          <p class="role">Методист ЦЦОД "IT-куб"</p>
+        </div>
+        <div class="team-member">
+          <img src="https://via.placeholder.com/150/d6eaf8/1a5276?text=Комарова" alt="Комарова Ю.В." />
+          <h4>Комарова Юлия Витальевна</h4>
+          <p class="role">Педагог-организатор</p>
+        </div>
+        <div class="team-member">
+          <img src="https://via.placeholder.com/150/d6eaf8/1a5276?text=Самарина" alt="Самарина О.С." />
+          <h4>Самарина Ольга Сергеевна</h4>
+          <p class="role">Администратор ЦЦОД "IT-куб"</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Педагоги -->
+  <section id="teachers" class="section">
+    <div class="container">
+      <h2>Наши педагоги</h2>
+      <p style="text-align: center; margin-bottom: 40px; color: #444;">Профессиональные преподаватели по всем направлениям</p>
+      <div class="team-grid">
+        <div class="team-member">
+          <img src="https://via.placeholder.com/150/aed6f1/1a5276?text=Андреева" alt="Андреева С.Г." />
+          <h4>Андреева Софья Геннадьевна</h4>
+          <p class="role">Педагог по направлениям:</p>
+          <p>Мобильная разработка, Компьютерная графика, LEGO WeDo 2.0</p>
+        </div>
+        <div class="team-member">
+          <img src="https://via.placeholder.com/150/aed6f1/1a5276?text=Семенова" alt="Семенова Е.И." />
+          <h4>Семенова Елена Ивановна</h4>
+          <p class="role">Педагог по направлению:</p>
+          <p>Лазерные технологии: резка и гравировка</p>
+        </div>
+        <div class="team-member">
+          <img src="https://via.placeholder.com/150/aed6f1/1a5276?text=Белоцерковский" alt="Белоцерковский К.Е." />
+          <h4>Белоцерковский Кирилл Евгеньевич</h4>
+          <p class="role">Педагог по направлениям:</p>
+          <p>VR/AR, 3D-моделирование, Scratch, Креативное программирование</p>
+        </div>
+        <div class="team-member">
+          <img src="https://via.placeholder.com/150/aed6f1/1a5276?text=Долянин" alt="Долянин А.А." />
+          <h4>Долянин Александр Александрович</h4>
+          <p class="role">Педагог по направлению:</p>
+          <p>Основы программирования БПЛА</p>
+        </div>
+        <div class="team-member">
+          <img src="https://via.placeholder.com/150/aed6f1/1a5276?text=Бельский" alt="Бельский А.С." />
+          <h4>Бельский Александр Сергеевич</h4>
+          <p class="role">Педагог по направлению:</p>
+          <p>Программирование на Python</p>
+        </div>
+        <div class="team-member">
+          <img src="https://via.placeholder.com/150/aed6f1/1a5276?text=Андреев" alt="Андреев В.А." />
+          <h4>Андреев Владислав Алексеевич</h4>
+          <p class="role">Педагог по направлению:</p>
+          <p>Системное администрирование</p>
+        </div>
+        <div class="team-member">
+          <img src="https://via.placeholder.com/150/aed6f1/1a5276?text=Вадыжев" alt="Вадыжев Д.Е." />
+          <h4>Вадыжев Даниил Евгеньевич</h4>
+          <p class="role">Педагог по направлениям:</p>
+          <p>Медиа, Цифровой контент, Проектная деятельность</p>
+        </div>
+        <div class="team-member">
+           <img src="https://via.placeholder.com/150/aed6f1/1a5276?text=Яблочков" alt="Яблочков Н.Н." />
+  <h4>Яблочков Никита Николаевич</h4>
+  <p class="role">Педагог по направлениям:</p>
+  <p>Разработка VR/AR, Юный разработчик Python</p>
+</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<!-- Программы -->
+<section id="programs" class="section bg-light">
+  <div class="container">
+    <h2>Наши образовательные программы</h2>
+    <p style="text-align: center; max-width: 900px; margin: 20px auto; color: #555;">
+      Мы предлагаем современные IT-программы для детей от 6 до 18 лет. Каждое направление разработано с учётом возраста, интересов и профессиональных перспектив.
+    </p>
+    <div class="programs-grid">
+      <div class="program-card">
+        <h4>Мобильная разработка</h4>
+        <p class="age">Возраст: 9–14 лет</p>
+        <p>Обучение созданию мобильных приложений на платформе MIT App Inventor с развитием логического и технического мышления.</p>
+        <a href="#" class="program-btn" onclick="openProgramLink('https://disk.yandex.ru/ваша-ссылка-1'); return false;">
+          Смотреть программу
+        </a>
+        <!-- ВСТАВЬ ССЫЛКУ НА ЯНДЕКС.ДИСК ДЛЯ "Мобильная разработка" ЗАМЕСТО https://disk.yandex.ru/ваша-ссылка-1 -->
+      </div>
+
+      <div class="program-card">
+        <h4>Компьютерная графика</h4>
+        <p class="age">Возраст: 13–18 лет</p>
+        <p>Освоение графического дизайна, цифровой обработки изображений и методов художественной работы с использованием IT.</p>
+        <a href="#" class="program-btn" onclick="openProgramLink('https://disk.yandex.ru/ваша-ссылка-2'); return false;">
+          Смотреть программу
+        </a>
+        <!-- ВСТАВЬ ССЫЛКУ НА ЯНДЕКС.ДИСК ДЛЯ "Компьютерная графика" ЗАМЕСТО https://disk.yandex.ru/ваша-ссылка-2 -->
+      </div>
+
+      <div class="program-card">
+        <h4>Робототехника. LEGO WeDo 2.0</h4>
+        <p class="age">Возраст: 7–9 лет</p>
+        <p>Проектное обучение, формирующее научное мышление и навыки решения задач через конструирование и программирование роботов.</p>
+        <a href="#" class="program-btn" onclick="openProgramLink('https://disk.yandex.ru/ваша-ссылка-3'); return false;">
+          Смотреть программу
+        </a>
+        <!-- ВСТАВЬ ССЫЛКУ НА ЯНДЕКС.ДИСК ДЛЯ "Робототехника. LEGO WeDo 2.0" ЗАМЕСТО https://disk.yandex.ru/ваша-ссылка-3 -->
+      </div>
+
+      <div class="program-card">
+        <h4>Веб-дизайн и разработка</h4>
+        <p class="age">Возраст: 12–18 лет</p>
+        <p>Создание сайтов с изучением HTML, CSS, JavaScript и основ бэкенда с акцентом на адаптивность и юзабилити.</p>
+        <a href="#" class="program-btn" onclick="openProgramLink('https://disk.yandex.ru/ваша-ссылка-4'); return false;">
+          Смотреть программу
+        </a>
+        <!-- ВСТАВЬ ССЫЛКУ НА ЯНДЕКС.ДИСК ДЛЯ "Веб-дизайн и разработка" ЗАМЕСТО https://disk.yandex.ru/ваша-ссылка-4 -->
+      </div>
+
+      <!-- Продолжай по такому же шаблону для всех программ... -->
+
+      <div class="program-card">
+        <h4>Разработка VR/AR</h4>
+        <p class="age">Возраст: 11–14 лет</p>
+        <p>Создание виртуальной и дополненной реальности в Unity с изучением C# и 3D-моделирования в Blender.</p>
+        <a href="#" class="program-btn" onclick="openProgramLink('https://disk.yandex.ru/ваша-ссылка-20'); return false;">
+          Смотреть программу
+        </a>
+        <!-- ВСТАВЬ ССЫЛКУ НА ЯНДЕКС.ДИСК ДЛЯ "Разработка VR/AR" ЗАМЕСТО https://disk.yandex.ru/ваша-ссылка-20 -->
+      </div>
+
+      <div class="program-card">
+        <h4>Юный разработчик Python</h4>
+        <p class="age">Возраст: 9–11 лет</p>
+        <p>Начальное программирование на Python с упором на логику, математику и практические задачи.</p>
+        <a href="#" class="program-btn" onclick="openProgramLink('https://disk.yandex.ru/ваша-ссылка-21'); return false;">
+          Смотреть программу
+        </a>
+        <!-- ВСТАВЬ ССЫЛКУ НА ЯНДЕКС.ДИСК ДЛЯ "Юный разработчик Python" ЗАМЕСТО https://disk.yandex.ru/ваша-ссылка-21 -->
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Расписание -->
+<section id="schedule" class="section">
+  <div class="container">
+    <h2>Расписание занятий</h2>
+    <p style="text-align: center; max-width: 900px; margin: 20px auto; color: #555;">
+      Актуальное расписание групп и направлений на текущий учебный год.
+    </p>
+    <div class="schedule-wrapper">
+      <table class="schedule-table">
+        <thead>
+          <tr>
+            <th>Название программы</th>
+            <th>Возраст</th>
+            <th>Группы</th>
+            <th>Время занятий</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Юный разработчик Python -->
+          <tr>
+            <td>Юный разработчик Python</td>
+            <td>9–11 лет</td>
+            <td>1РТ</td>
+            <td>сб 13:40–14:25</td>
+          </tr>
+
+          <!-- Создание игр Kodu Game Lab -->
+          <tr>
+            <td>Создание игр Kodu Game Lab</td>
+            <td>8–12 лет</td>
+            <td>3К</td>
+            <td>пт 14:40–15:50</td>
+          </tr>
+
+          <!-- Первые шаги в IT -->
+          <tr>
+            <td>Первые шаги в IT</td>
+            <td>6–8 лет</td>
+            <td>1ИТ</td>
+            <td>пт 16:30–17:00</td>
+          </tr>
+
+          <!-- Программирование Arduino -->
+          <tr>
+            <td>Программирование Arduino</td>
+            <td>9–12 лет</td>
+            <td>1А</td>
+            <td>пт 14:40–16:20</td>
+          </tr>
+
+          <!-- Робототехника. LEGO WeDo 2.0 -->
+          <tr>
+            <td>Робототехника. LEGO WeDo 2.0</td>
+            <td>7–9 лет</td>
+            <td>3W</td>
+            <td>пн 18:20–19:30</td>
+          </tr>
+
+          <!-- Медиа -->
+          <tr>
+            <td>Медиа</td>
+            <td>12–18 лет</td>
+            <td>5МЛ</td>
+            <td>пн-ср 16:30–18:10</td>
+          </tr>
+
+          <!-- Scratch программирование -->
+          <tr>
+            <td>Scratch программирование</td>
+            <td>9–12 лет</td>
+            <td>6СП<br>7СП</td>
+            <td>пн-ср 14:40–16:20<br>пн-ср 16:30–18:10</td>
+          </tr>
+
+          <!-- Кибергигиена -->
+          <tr>
+            <td>Кибергигиена</td>
+            <td>9–12 лет</td>
+            <td>1КГ</td>
+            <td>вт-чт 16:30–18:10</td>
+          </tr>
+
+          <!-- Системное администрирование -->
+          <tr>
+            <td>Системное администрирование</td>
+            <td>12–16 лет</td>
+            <td>11С</td>
+            <td>вт-чт 14:40–16:20</td>
+          </tr>
+
+          <!-- Программирование на языке Python. Advanced -->
+          <tr>
+            <td>Программирование на языке Python. Advanced</td>
+            <td>12–18 лет</td>
+            <td>1ПА</td>
+            <td>пт 16:30–17:15</td>
+          </tr>
+
+          <!-- Основы БПЛА -->
+          <tr>
+            <td>Основы БПЛА</td>
+            <td>9–11 лет</td>
+            <td>7ПБ</td>
+            <td>вт-чт 18:20–20:00</td>
+          </tr>
+
+          <!-- Введение в робототехнику -->
+          <tr>
+            <td>Введение в робототехнику</td>
+            <td>10–14 лет</td>
+            <td>4РТ<br>5РТ</td>
+            <td>пн-ср 14:40–16:20<br>пн-ср 16:30–18:10</td>
+          </tr>
+
+          <!-- Цифровые технологии -->
+          <tr>
+            <td>Цифровые технологии</td>
+            <td>10–14 лет</td>
+            <td>1ЦТ<br>2ЦТ</td>
+            <td>вт-чт 14:50–16:30<br>вт-чт 16:40–18:20</td>
+          </tr>
+
+          <!-- Креативное программирование -->
+          <tr>
+            <td>Креативное программирование</td>
+            <td>6–8 лет</td>
+            <td>6КП<br>7КП</td>
+            <td>вт-чт 14:40–15:50<br>вт-чт 16:30–17:40</td>
+          </tr>
+
+          <!-- Мобильная разработка -->
+          <tr>
+            <td>Мобильная разработка</td>
+            <td>9–14 лет</td>
+            <td>16М<br>17М</td>
+            <td>пн-ср 14:40–16:20<br>пн-ср 16:30–18:10</td>
+          </tr>
+
+          <!-- Компьютерная графика -->
+          <tr>
+            <td>Компьютерная графика</td>
+            <td>13–18 лет</td>
+            <td>4ОК<br>5ОК</td>
+            <td>вт-чт 14:40–16:20<br>вт-чт 16:30–18:10</td>
+          </tr>
+
+          <!-- Основы БПЛА (повтор) -->
+          <tr>
+            <td>Основы БПЛА</td>
+            <td>11–13 лет</td>
+            <td>5ПБ<br>6ПБ</td>
+            <td>вт-чт 14:40–16:20<br>вт-чт 16:30–18:10</td>
+          </tr>
+
+          <!-- Программирование на языке Python -->
+          <tr>
+            <td>Программирование на языке Python</td>
+            <td>12–16 лет</td>
+            <td>12П<br>13П</td>
+            <td>пн-ср 16:30–18:10<br>пн-ср 18:20–20:00</td>
+          </tr>
+
+          <!-- Разработка приложений виртуальной реальности -->
+          <tr>
+            <td>Разработка приложений виртуальной реальности</td>
+            <td>11–14 лет</td>
+            <td>8V<br>9V</td>
+            <td>ср 18:20–20:00, сб 10:00–11:40<br>чт 18:20–20:00, сб 11:50–13:30</td>
+          </tr>
+
+          <!-- Основы 3D-моделирования -->
+          <tr>
+            <td>Основы 3D-моделирования</td>
+            <td>8–11 лет</td>
+            <td>3ОМ<br>4ОМ</td>
+            <td>вт-чт 18:20–19:30<br>пн-ср 18:20–19:30</td>
+          </tr>
+
+          <!-- Веб-дизайн и разработка -->
+          <tr>
+            <td>Веб-дизайн и разработка</td>
+            <td>12–18 лет</td>
+            <td>1ВД<br>2ВД</td>
+            <td>пн-ср 14:40–16:20<br>пн-ср 16:30–18:10</td>
+          </tr>
+
+          <!-- Фотография. Basic -->
+          <tr>
+            <td>Фотография. Basic</td>
+            <td>12–18 лет</td>
+            <td>1ФБ<br>2ФБ</td>
+            <td>пн-ср 18:20–20:00<br>вт-чт 18:20–20:00</td>
+          </tr>
+
+          <!-- Освоение технологий 3D-печати -->
+          <tr>
+            <td>Освоение технологий 3D-печати</td>
+            <td>10–14 лет</td>
+            <td>1ТП</td>
+            <td>вт 14:40–14:45</td>
+          </tr>
+
+          <!-- Фотография. PRO -->
+          <tr>
+            <td>Фотография. PRO</td>
+            <td>12–18 лет</td>
+            <td>1ФП</td>
+            <td>вт-чт 16:30–18:10</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+  <!-- Мероприятия -->
+  <section id="events" class="section bg-light">
+    <div class="container">
+      <h2>Мероприятия</h2>
+      <p>План ближайших мероприятий:</p>
+      <ul class="events-list">
+        <li>
+          <strong>IT-Хакатон "Код будущего"</strong><br>
+          <em>15 ноября 2025 г.</em> — участие в командном программировании
+        </li>
+        <li>
+          <strong>Выставка проектов учащихся</strong><br>
+          <em>10 декабря 2025 г.</em> — демонстрация VR, роботов и медиа
+        </li>
+        <li>
+          <strong>День открытых дверей</strong><br>
+          <em>25 ноября 2025 г.</em> — приглашаем всех желающих
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Новости -->
+  <section id="news" class="section">
+    <div class="container">
+      <h2>Новости центра</h2>
+      <div class="news-grid">
+        <div class="news-item">
+          <h4>Набор на 2025–2026 учебный год 📚</h4>
+          <p>Открыт приём заявок через Навигатор 52. Подробности на странице регистрации.</p>
+        </div>
+        <div class="news-item">
+          <h4>Учись в Нижнем! 🚀</h4>
+          <p>12 июня наш Центр принял участие в Региональном фестивале "Учись в Нижнем!" на площади Минина и Пожарского, где вместе с лучшими образовательными организациями области демонстрировали, каким захватывающим может быть мир знаний</p>
+        </div>
+        <div class="news-item">
+          <h4>Выпускной в кубе📚✨</h4>
+          <p>Наши ученики успешно завершили обучение и получили заслуженные сертификаты! </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Документы -->
+  <section id="documents" class="section bg-light">
+    <div class="container">
+      <h2>Документы</h2>
+      <p>Ознакомьтесь с официальными документами центра:</p>
+      <ul class="documents-list">
+
+        <li><a href="Об утверждении ДООП (2).pdf"> Приказ об утверждении дополнительных общеобразовательных общеразвивающих программ (PDF)</a></li>
+  
+        <h2>Локальные акты о деятельности IT-Куба</h2>
+        <li><a href="pol_r_zanyat.pdf"> Положение о режиме занятий обучающихся (PDF)</a></li>
+        <li><a href="pol_raz_r_p.pdf">  Положение по разработке рабочих программ(PDF)</a></li>
+        <li><a href="Правила приема, перевода, отчисления.pdf">Правила приема, перевода, отчисления (PDF)</a></li>
+        <li><a href="Положение о деятельности центра цифрового образования детей IT-куб (2024 г.).pdf">Положение о деятельности центра цифрового образования детей IT-куб (2024 г.) (PDF)</a></li>
+        <h2>Распорядительные акты о деятельности IT-Куба</h2>
+        <li><a href="*"> План работы ЦЦОД «IT-куб» на 2025-2026 учебный год (PDF)</a></li>
+        <li><a href="Об_утверждении_учебного_плана_на_2025_2026_учебный_год.pdf"> Учебный план ЦЦОД «IT-куб» на 2025-2026 учебный год (PDF)</a></li>
+        
+        <h2>Расписание</h2>
+        <li><a href="Об_утверждении_расписания_занятий_на_2025_2026_учебный_год_2 (1).pdf"> Расписание занятий ЦЦОД «IT-куб» на 2025-2026 учебный год (PDF)</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Регистрация -->
+  <section id="register" class="section">
+    <div class="container">
+      <h2>Регистрация на обучение</h2>
+      <p>Запишите своего ребенка на бесплатное обучение через портал <strong>Навигатор 52</strong>.</p>
+      <a href="https://р52.навигатор.дети/directivities?organizer=3646" target="_blank" class="btn">
+        Перейти к регистрации
+      </a>
+      <p style="text-align: center; margin-top: 20px; font-size: 0.95rem; color: #555;">
+        Регистрация проходит на официальном портале дополнительного образования Нижегородской области
+      </p>
+    </div>
+  </section>
+
+<!-- Контакты и карта -->
+<section id="contacts" class="section bg-light">
+  <div class="container">
+    <h2>Контакты и расположение</h2>
+    <p>Центр цифрового образования детей «IT-КУБ» расположен на базе Нижегородского колледжа малого бизнеса.</p>
+    
+    <div class="contact-info">
+      <div class="info">
+        <h3>Адрес</h3>
+        <p>г. Нижний Новгород,<br>ул. Маршала Малиновского, д. 1</p>
+      </div>
+      <div class="info">
+        <h3>Телефон</h3>
+        <p>+7 (999) 078-86-99</p>
+      </div>
+      <div class="info">
+        <h3>Email</h3>
+        <p><a href="mailto:it-cube.nn@yandex.ru">it-cube.nn@yandex.ru</a></p>
+      </div>
+      <div class="info">
+        <h3>Мы в соцсетях</h3>
+        <p><a href="https://vk.com/itcube52" target="_blank">ВКонтакте</a></p>
+      </div>
+    </div>
+
+    <!-- Карта: уменьшенная высота -->
+    <div class="yandex-map">
+      <iframe 
+        src="https://yandex.ru/map-widget/v1/?um=constructor%3Aa1d7b9a8f3d8e3e2b1c1d5f6e7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6~1560965370~17&source=constructor"
+        width="60%" 
+        height="300" 
+        frameborder="0" 
+        style="border: 0; border-radius: 12px; margin-top: 25px; box-shadow: 0 6px 15px rgba(0,0,0,0.1);">
+      </iframe>
+      <p style="text-align: center; margin-top: 10px; color: #3498db; font-weight: 500;">
+        IT-КУБ на карте — ул. Маршала Малиновского, д. 1
+      </p>
+    </div>
+
+    <!-- Кнопка "Проложить маршрут" -->
+    <div class="map-actions" style="text-align: center; margin: 30px 0;">
+      <a 
+        href="https://yandex.ru/map-widget/v1/?um=constructor%3Aa1d7b9a8f3d8e3e2b1c1d5f6e7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6~1560965370~17&source=constructor" 
+        target="_blank" 
+        class="btn-route">
+        🚗 Проложить маршрут
+      </a>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <img src="ITCube_фирменный знак-09.png" alt="Логотип" style="max-width: 150px; height: auto;" />
+          <p><strong>IT-КУБ Нижний Новгород</strong><br>
+          На базе Нижегородского колледжа малого бизнеса</p>
+        </div>
+        <div class="footer-contact">
+          <p>📞 +7 (999) 078-86-99</p>
+          <p>📧 <a href="mailto:it-cube.nn@yandex.ru">it-cube.nn@yandex.ru</a></p>
+          <p>📍 <a href="#contacts">ул. Маршала Малиновского, д. 1</a></p>
+          <p>📘 <a href="https://vk.com/itcube52" target="_blank">ВКонтакте</a></p>
+        </div>
+        <div class="footer-links">
+          <p><a href="#documents">Документы</a></p>
+          <p><a href="#schedule">Расписание</a></p>
+          <p><a href="#events">Мероприятия</a></p>
+          <p><a href="#news">Новости</a></p>
+        </div>
+      </div>
+      <div class="copyright">
+        &copy; 2025 IT-КУБ Нижний Новгород. Все права защищены.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Подключаем JavaScript из отдельного файла -->
+  <script src="script.js"></script>
+</body>
+</html>
